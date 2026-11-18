@@ -1,0 +1,3 @@
+[Home](Home) | [Getting started](Setting-up-the-files-for-a-subsite) | [Guides](Keeping-a-physical-robots-txt-current) | [Reference](Admin-pages-and-settings) | [Troubleshooting](Troubleshooting) | [Project](Project) | [README](https://github.com/UAMS-Web/uamswp-per-site-wayfinding#readme) | [Repository](https://github.com/UAMS-Web/uamswp-per-site-wayfinding)
+
+Written against the unreleased `main` branch, after v1.3.3. Edit these pages in [`docs/wiki/`](https://github.com/UAMS-Web/uamswp-per-site-wayfinding/tree/main/docs/wiki) through a pull request; edits made in the wiki are overwritten by the next publish.
